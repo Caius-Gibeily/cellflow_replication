@@ -1,0 +1,27 @@
+/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/src/cellflow/preprocessing/_pca.py:57: ImplicitModificationWarning: Setting element `.varm['X_mean']` of view, initializing view as actual.
+  adata.varm["X_mean"] = np.array(X.mean(axis=0).T)
+/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/src/cellflow/preprocessing/_pca.py:201: ImplicitModificationWarning: Setting element `.obsm['X_pca']` of view, initializing view as actual.
+  query_adata.obsm[obsm_key_added] = np.array((X - np.transpose(np.array(ref_means))) @ np.array(ref_pcs))
+/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/.pixi/envs/default/lib/python3.12/functools.py:912: ImplicitModificationWarning: Transforming to str index.
+  return dispatch(args[0].__class__)(*args, **kw)
+Traceback (most recent call last):
+  File "/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/ineuron_predict.py", line 93, in <module>
+    x_pred = cf.predict(
+             ^^^^^^^^^^^
+  File "/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/src/cellflow/model/_cellflow.py", line 640, in predict
+    pred_data = self._dm.get_prediction_data(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/src/cellflow/data/_datamanager.py", line 242, in get_prediction_data
+    cond_data = self._get_condition_data(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/src/cellflow/data/_datamanager.py", line 607, in _get_condition_data
+    df = covariate_data[uniq_sample_keys + perturbation_covariates_keys + [self.control_key]].copy()
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/.pixi/envs/default/lib/python3.12/site-packages/pandas/core/frame.py", line 4119, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/.pixi/envs/default/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/.pixi/envs/default/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['CTRL'] not in index"

@@ -1,0 +1,8 @@
+/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/src/cellflow/preprocessing/_pca.py:57: ImplicitModificationWarning: Setting element `.varm['X_mean']` of view, initializing view as actual.
+  adata.varm["X_mean"] = np.array(X.mean(axis=0).T)
+/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/src/cellflow/preprocessing/_pca.py:201: ImplicitModificationWarning: Setting element `.obsm['X_pca']` of view, initializing view as actual.
+  query_adata.obsm[obsm_key_added] = np.array((X - np.transpose(np.array(ref_means))) @ np.array(ref_pcs))
+/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/.pixi/envs/default/lib/python3.12/functools.py:912: ImplicitModificationWarning: Transforming to str index.
+  return dispatch(args[0].__class__)(*args, **kw)
+/beegfs/labs/weinstocklab/projects/cgibeil/CellFlow/.pixi/envs/default/lib/python3.12/site-packages/anndata/_core/anndata.py:1823: UserWarning: Observation names are not unique. To make them unique, call `.obs_names_make_unique`.
+  utils.warn_names_duplicates("obs")

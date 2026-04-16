@@ -157,3 +157,6 @@ tests/plotting/actual_figures/
 
 # huggingface
 hub/
+# pixi environments
+.pixi/*
+!.pixi/config.toml
