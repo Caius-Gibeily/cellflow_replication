@@ -144,7 +144,7 @@ notebooks/*.pdf
 *.pickle
 *.h5ad
 *.p
-*.pkl
+model/*.pkl
 # UML generation
 classes.dot
 packages.dot
