@@ -144,7 +144,7 @@ notebooks/*.pdf
 *.pickle
 *.h5ad
 *.p
-model/*.pkl
+model/CellFlow.pkl
 # UML generation
 classes.dot
 packages.dot
